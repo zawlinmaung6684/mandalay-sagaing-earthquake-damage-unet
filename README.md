@@ -118,7 +118,6 @@ git clone https://github.com/zawlinmaung6684/mandalay-sagaing-earthquake-damage-
 5. `U-Net Analysis Part II.ipynb`
 6. `U-Net Analysis Part III.ipynb`
 
----
 
 ## Acknowledgments & Third-Party Data Sources
 - **Copernicus Sentinel-1 & Sentinel-2** data processed via Google Earth Engine (ESA)
