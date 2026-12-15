@@ -2,7 +2,6 @@
 
 End-to-end geospatial deep learning pipeline for pixel- and building-level structural damage segmentation following the **March 28, 2025 ($M_w$ 7.7) Mandalay–Sagaing earthquake** in central Myanmar using Copernicus **Sentinel-2** optical imagery, **Sentinel-1** C-band Synthetic Aperture Radar (SAR), **OpenStreetMap** building footprints, and **UNOSAT** rapid damage assessments.
 
----
 
 ## Author, Thesis Attribution & Copyright
 
@@ -14,7 +13,6 @@ End-to-end geospatial deep learning pipeline for pixel- and building-level struc
 > All code, data pipelines, model implementations, and experimental workflows in this repository are the original work of **Zaw Lin Maung**, developed for his Bachelor's Thesis at the Faculty of Environmental Sciences, Czech University of Life Sciences Prague (CZU FZP).  
 > The Bachelor's Thesis manuscript and associated academic deliverables are under the **copyright of CZU FZP (Czech University of Life Sciences Prague, Faculty of Environmental Sciences)** in accordance with Act No. 121/2000 Coll. (Czech Copyright Act) and Act No. 111/1998 Coll. (Higher Education Act).
 
----
 
 ## Overview
 
@@ -26,7 +24,6 @@ Rapid post-earthquake damage assessment at open-access **10 m** satellite resolu
 
 This project benchmarks **Unimodal Optical (8 ch)**, **Unimodal SAR (4 ch)**, and **Early-Fusion Bimodal (12 ch)** 2D U-Net models under **Spatial Block Cross-Validation (SBCV)** across the Ayeyarwady River.
 
----
 
 ## Study Area & Geomatics Frame
 
@@ -38,7 +35,6 @@ This project benchmarks **Unimodal Optical (8 ch)**, **Unimodal SAR (4 ch)**, an
 | **Grid-Snapped Extent** | $20,480\text{ m} \times 20,480\text{ m}$ ($419.43\text{ km}^2$) |
 | **Master Raster Dimensions** | $2,048 \times 2,048$ pixels ($8 \times 8 = 64$ non-overlapping $256 \times 256$ tiles) |
 
----
 
 ## Methodology Summary
 
@@ -67,7 +63,6 @@ This project benchmarks **Unimodal Optical (8 ch)**, **Unimodal SAR (4 ch)**, an
 - **Objective**: Building-Masked Compound Loss evaluated strictly inside $\Omega_{\text{built}}$ (`built_mask == 1.0`): $\mathcal{L}$<sub>Compound</sub> $= 1.0 \cdot \mathcal{L}$<sub>BCE-Weighted</sub>$(w$<sub>pos</sub>$=8.90) + 2.0 \cdot \mathcal{L}$<sub>SoftDice</sub>$(\epsilon=1.0)$
 - **Optimization:** `AdamW` ($\text{lr}=10^{-4}$, $\text{weight decay}=10^{-2}$), `ReduceLROnPlateau` ($\gamma=0.5$, patience=4), global $L$<sub>2</sub> gradient clipping ($\tau$<sub>clip</sub>$=1.0$), $D$<sub>4</sub> synchronized flips/90° rotations (train only), early stopping (patience=10), max 40 epochs
 
----
 
 ## Key Results (Held-Out Sagaing Test Sector)
 
@@ -79,7 +74,6 @@ This project benchmarks **Unimodal Optical (8 ch)**, **Unimodal SAR (4 ch)**, an
 
 Full-scene wall-to-wall inference ($2,048 \times 2,048$) was exported as LZW-compressed `float32` probability and `uint8` binary GeoTIFFs for township-level zonal risk aggregation in ArcGIS Pro (`τ = 0.20` for SAR).
 
----
 
 ## Repository Structure
 
@@ -106,7 +100,6 @@ Full-scene wall-to-wall inference ($2,048 \times 2,048$) was exported as LZW-com
     └── gis_deliverables/                               # Full-scene 2048x2048 LZW GeoTIFF probability & binary maps
 ```
 
----
 
 ## Cloning & Usage
 
