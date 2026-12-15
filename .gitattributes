@@ -1,0 +1,4 @@
+*.pt filter=lfs diff=lfs merge=lfs -text
+Earthquake_Thesis_Data/bimodal_cube.tif filter=lfs diff=lfs merge=lfs -text
+Earthquake_Thesis_Data/S1_SAR_PrePost_10m.tif filter=lfs diff=lfs merge=lfs -text
+Earthquake_Thesis_Data/S2_Optical_PrePost_10m.tif filter=lfs diff=lfs merge=lfs -text

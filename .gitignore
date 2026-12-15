@@ -1,0 +1,13 @@
+# Exclude thesis manuscript
+bachelor_thesis.docx
+*.docx
+
+# Jupyter / Colab checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Python & OS artifacts
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

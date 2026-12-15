@@ -1,0 +1,392 @@
+{
+    "train_files": [
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r0_c4.npz",
+            "row": 0,
+            "col": 4,
+            "damage": 0
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r0_c5.npz",
+            "row": 0,
+            "col": 5,
+            "damage": 30
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r0_c6.npz",
+            "row": 0,
+            "col": 6,
+            "damage": 155
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r0_c7.npz",
+            "row": 0,
+            "col": 7,
+            "damage": 3
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r1_c4.npz",
+            "row": 1,
+            "col": 4,
+            "damage": 0
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r1_c5.npz",
+            "row": 1,
+            "col": 5,
+            "damage": 388
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r1_c6.npz",
+            "row": 1,
+            "col": 6,
+            "damage": 70
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r1_c7.npz",
+            "row": 1,
+            "col": 7,
+            "damage": 68
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r2_c4.npz",
+            "row": 2,
+            "col": 4,
+            "damage": 66
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r2_c5.npz",
+            "row": 2,
+            "col": 5,
+            "damage": 353
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r2_c6.npz",
+            "row": 2,
+            "col": 6,
+            "damage": 134
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r2_c7.npz",
+            "row": 2,
+            "col": 7,
+            "damage": 33
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r3_c4.npz",
+            "row": 3,
+            "col": 4,
+            "damage": 45
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r3_c5.npz",
+            "row": 3,
+            "col": 5,
+            "damage": 505
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r3_c6.npz",
+            "row": 3,
+            "col": 6,
+            "damage": 162
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r3_c7.npz",
+            "row": 3,
+            "col": 7,
+            "damage": 71
+        }
+    ],
+    "val_files": [
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r4_c4.npz",
+            "row": 4,
+            "col": 4,
+            "damage": 47
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r4_c5.npz",
+            "row": 4,
+            "col": 5,
+            "damage": 21
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r4_c6.npz",
+            "row": 4,
+            "col": 6,
+            "damage": 205
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r4_c7.npz",
+            "row": 4,
+            "col": 7,
+            "damage": 89
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r5_c4.npz",
+            "row": 5,
+            "col": 4,
+            "damage": 130
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r5_c5.npz",
+            "row": 5,
+            "col": 5,
+            "damage": 13
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r5_c6.npz",
+            "row": 5,
+            "col": 6,
+            "damage": 25
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r5_c7.npz",
+            "row": 5,
+            "col": 7,
+            "damage": 121
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r6_c4.npz",
+            "row": 6,
+            "col": 4,
+            "damage": 0
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r6_c5.npz",
+            "row": 6,
+            "col": 5,
+            "damage": 8
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r6_c6.npz",
+            "row": 6,
+            "col": 6,
+            "damage": 28
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r6_c7.npz",
+            "row": 6,
+            "col": 7,
+            "damage": 63
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r7_c4.npz",
+            "row": 7,
+            "col": 4,
+            "damage": 6
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r7_c5.npz",
+            "row": 7,
+            "col": 5,
+            "damage": 27
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r7_c6.npz",
+            "row": 7,
+            "col": 6,
+            "damage": 7
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r7_c7.npz",
+            "row": 7,
+            "col": 7,
+            "damage": 22
+        }
+    ],
+    "test_files": [
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r0_c0.npz",
+            "row": 0,
+            "col": 0,
+            "damage": 0
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r0_c1.npz",
+            "row": 0,
+            "col": 1,
+            "damage": 0
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r0_c2.npz",
+            "row": 0,
+            "col": 2,
+            "damage": 1
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r0_c3.npz",
+            "row": 0,
+            "col": 3,
+            "damage": 19
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r1_c0.npz",
+            "row": 1,
+            "col": 0,
+            "damage": 8
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r1_c1.npz",
+            "row": 1,
+            "col": 1,
+            "damage": 1
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r1_c2.npz",
+            "row": 1,
+            "col": 2,
+            "damage": 1
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r1_c3.npz",
+            "row": 1,
+            "col": 3,
+            "damage": 0
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r2_c0.npz",
+            "row": 2,
+            "col": 0,
+            "damage": 0
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r2_c1.npz",
+            "row": 2,
+            "col": 1,
+            "damage": 1
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r2_c2.npz",
+            "row": 2,
+            "col": 2,
+            "damage": 0
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r2_c3.npz",
+            "row": 2,
+            "col": 3,
+            "damage": 0
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r3_c0.npz",
+            "row": 3,
+            "col": 0,
+            "damage": 0
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r3_c1.npz",
+            "row": 3,
+            "col": 1,
+            "damage": 26
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r3_c2.npz",
+            "row": 3,
+            "col": 2,
+            "damage": 14
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r3_c3.npz",
+            "row": 3,
+            "col": 3,
+            "damage": 0
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r4_c0.npz",
+            "row": 4,
+            "col": 0,
+            "damage": 98
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r4_c1.npz",
+            "row": 4,
+            "col": 1,
+            "damage": 75
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r4_c2.npz",
+            "row": 4,
+            "col": 2,
+            "damage": 52
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r4_c3.npz",
+            "row": 4,
+            "col": 3,
+            "damage": 0
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r5_c0.npz",
+            "row": 5,
+            "col": 0,
+            "damage": 3
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r5_c1.npz",
+            "row": 5,
+            "col": 1,
+            "damage": 387
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r5_c2.npz",
+            "row": 5,
+            "col": 2,
+            "damage": 209
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r5_c3.npz",
+            "row": 5,
+            "col": 3,
+            "damage": 57
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r6_c0.npz",
+            "row": 6,
+            "col": 0,
+            "damage": 8
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r6_c1.npz",
+            "row": 6,
+            "col": 1,
+            "damage": 270
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r6_c2.npz",
+            "row": 6,
+            "col": 2,
+            "damage": 172
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r6_c3.npz",
+            "row": 6,
+            "col": 3,
+            "damage": 56
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r7_c0.npz",
+            "row": 7,
+            "col": 0,
+            "damage": 0
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r7_c1.npz",
+            "row": 7,
+            "col": 1,
+            "damage": 79
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r7_c2.npz",
+            "row": 7,
+            "col": 2,
+            "damage": 54
+        },
+        {
+            "path": "/content/drive/MyDrive/Earthquake_Thesis_Data/patches_256/patch_r7_c3.npz",
+            "row": 7,
+            "col": 3,
+            "damage": 3
+        }
+    ]
+}
