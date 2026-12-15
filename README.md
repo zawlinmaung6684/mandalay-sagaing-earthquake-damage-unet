@@ -64,9 +64,8 @@ This project benchmarks **Unimodal Optical (8 ch)**, **Unimodal SAR (4 ch)**, an
 
 ### 3. Model Architecture & Training Protocol
 - **Architecture:** Parameter-matched symmetric 4-stage 2D U-Net (`64 → 128 → 256 → 512 → 1024`, ~31.04M parameters across all 3 streams via dynamic input channel adaptation)
-- **Objective:** Building-Masked Compound Loss evaluated strictly inside $\Omega_{\text{built}}$ (`built_mask == 1.0`):
-  $$\mathcal{L}_{\text{Compound}} = 1.0 \cdot \mathcal{L}_{\text{BCE\_Weighted}}(w_{\text{pos}}=8.90) + 2.0 \cdot \mathcal{L}_{\text{SoftDice}}(\epsilon=1.0)$$
-- **Optimization:** `AdamW` ($\text{lr}=10^{-4}$, $\text{weight\_decay}=10^{-2}$), `ReduceLROnPlateau` ($\gamma=0.5$, patience=4), global $L_2$ gradient clipping ($\tau_{\text{clip}}=1.0$), $D_4$ synchronized flips/90° rotations (train only), early stopping (patience=10), max 40 epochs
+- **Objective**: Building-Masked Compound Loss evaluated strictly inside $\Omega_{\text{built}}$ (`built_mask == 1.0`): $\mathcal{L}$<sub>Compound</sub> $= 1.0 \cdot \mathcal{L}$<sub>BCE-Weighted</sub>$(w$<sub>pos</sub>$=8.90) + 2.0 \cdot \mathcal{L}$<sub>SoftDice</sub>$(\epsilon=1.0)$
+- **Optimization:** `AdamW` ($\text{lr}=10^{-4}$, $\text{weight decay}=10^{-2}$), `ReduceLROnPlateau` ($\gamma=0.5$, patience=4), global $L$<sub>2</sub> gradient clipping ($\tau$<sub>clip</sub>$=1.0$), $D$<sub>4</sub> synchronized flips/90° rotations (train only), early stopping (patience=10), max 40 epochs
 
 ---
 
